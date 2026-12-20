@@ -1,0 +1,16 @@
+.venv/
+.local/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.adk/
+__pycache__/
+*.pyc
+.env*
+*.env
+*.env.*
+!.env.example
+dist/
+*.egg-info/
+secrets/
+.claude/settings.local.json

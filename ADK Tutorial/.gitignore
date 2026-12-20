@@ -1,0 +1,12 @@
+.env*
+*.env
+*.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.adk/
+.local/
+.DS_Store
+secrets/
